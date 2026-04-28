@@ -1,0 +1,10 @@
+.footer-page{
+    height: 50vh;
+    width: 100vw;
+    background-color: rgb(137,128,128);
+    margin-top: 20px; 
+}
+.footer-text{
+    display: flex;
+    justify-content: space-between;
+}

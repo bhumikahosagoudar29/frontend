@@ -1,0 +1,23 @@
+.navbar{
+    height: 10vh;
+    width: 100vw;
+    background-color: black;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.logo{
+  color: white;
+  display: flex;
+  flex-direction: row;
+  font-size: 28px;
+}
+.nav-links{
+    color: white;
+    display: flex;
+    flex-direction: row;
+   gap: 20px;
+   text-align: end;
+   list-style: none;
+
+}
